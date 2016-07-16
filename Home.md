@@ -1,24 +1,5 @@
 Welcome to the L-per wiki!
 
-## Table of Contents
-  * [App Design](#app-design)
-    * [Objective](#objective)
-    * [Audience](#audience)
-    * [Experience](#experience)
-  * [Technical](#technical)
-    * [Screens](#Screens)
-    * [External services](#external-services)
-    * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
-  * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1)
-    * [Week 2](#week-2)
-    * [Week 3](#week-3)
-    * [Week 4](#week-4)
-    * [Week 5](#week-5)
-    * [Week 6](#week-6)
-
----
-
 ### App Design
 
 #### Objective
@@ -68,18 +49,20 @@ Welcome to the L-per wiki!
 #### Week 1
 _planing your app_
 * Plan the overall layout
-* Layout planning
+* Get the live tracking working
 
 #### Week 2
 _finishing a usable build_
-* Get the live run tracker function working
+* Start using core data to have the list of runs appear
+* Have a more detailed page of each run from each specific cell
+* Get the phone to work in addition to the simulator
 
 #### Week 3
-* Work with parse to help save all the runs
-* Populate the table view with all of the past runs
+* Work on polishing
+* Apple watch connectivity
 
 #### Week 4
-* Work on detailed runs page
+* Polishing
 
 #### Week 5
 _starting the polish_
